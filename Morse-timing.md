@@ -32,13 +32,13 @@ More information can be found in the Wikipedia article [Speed in words per minut
 
 When learning Morse code, it's best to hear each individual character sent at full speed, at least 18 or 20 wpm. Otherwise there's a temptation to count the dots and dashes instead of hearing each character as a complete sound unit.
 
-To apply Farnsworth timing, first a delta is calculated, which is the amount of space that needs to added to each word to bring the overall code speed down to the required words per minute.
+To apply Farnsworth timing, first a delta is calculated, which is the amount of space that needs to be added to each word to bring the overall code speed down to the required words per minute.
 
 `delta = 60000 / wpm - 60000 / cwpm`
 
 where `delta` is the number of milliseconds to add to each word, `cwpm` is the character speed, and `wpm` is the overall speed.
 
-If Farnsworth word spacing is in effect, this delta is added to the normal 7 unit space between each word. In the more usual case of character spacing, 1/3 of delta is added to the word spacing and 1/6 of delta to the normal character spacing. In the nominal case of a 5 letter word, this accounts for the entire delta.
+If Farnsworth word spacing is in effect, this delta is added to the normal 7 unit space between each word. In the more usual case of character spacing, 1/3 of `delta` is added to the word spacing and 1/6 of `delta` to the normal character spacing. In the nominal case of a 5 letter word, this accounts for the entire delta.
 
 To learn more about the timing of International Morse and details of the Farnsworth method, see the ARRL document [A Standard for Morse Timing Using the Farnsworth Technique](http://www.arrl.org/files/file/Technology/x9004008.pdf).
 
