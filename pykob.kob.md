@@ -1,6 +1,6 @@
-# kob — key and sounder support
+# pykob.kob — key and sounder support
 
-**Source code:** pykob/kob.py
+**Source code:** [pykob/kob.py](https://github.com/MorseKOB/PyKOB/blob/master/pykob/kob.py)
 
 This module defines a class whose objects correspond to a key and sounder. Either or both may be attached to the computer by a serial port.
 * Key inputs can be processed synchronously by using the _key_ function, or asynchronously by specifying the optional _callback_ parameter.
@@ -10,7 +10,7 @@ This module defines a class whose objects correspond to a key and sounder. Eithe
 
 ## KOB class
 
-_class_ kob.**KOB**(_port=None, audio=False, echo=False, callback=None_)
+_class_ pykob.kob.**KOB**(_port=None, audio=False, echo=False, callback=None_)
 * _port_: device name or None; typical device names are 'COM3' for Windows or '/dev/ttyUSB0' for Linux
 * _audio_: send simulated sounder audio to the speakers (_True_ or _False_)
 * _echo_: cause sounder output to follow key input (_True_ or _False_)
@@ -18,11 +18,11 @@ _class_ kob.**KOB**(_port=None, audio=False, echo=False, callback=None_)
 
 ### Methods
 
-kob.**key**()
+KOB.**key**()
 * returns a [code sequence](Code-sequences#code-sequences) received from the key
 
-kob.**sounder**(_code_)
+KOB.**sounder**(_code_)
 * _code_: the [code sequence](Code-sequences#code-sequences) to be sent to the sounder
 
-kob.**callback**(_code_)
+KOB.**callback**(_code_)
 * _code_: a [code sequence](Code-sequences#code-sequences) received from the key
