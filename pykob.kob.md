@@ -16,7 +16,7 @@ _class_ pykob.kob.**KOB**(_port=None, audio=False, echo=False, callback=None_)
 * _echo_: cause sounder output to follow key input (_True_ or _False_)
 * _callback_: function called whenever a [code sequence](Code-sequences#code-sequences) is received from the key
 
-### Methods
+### KOB methods
 
 KOB.**key**()
 * returns a [code sequence](Code-sequences#code-sequences) received from the key
