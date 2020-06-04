@@ -13,7 +13,13 @@ There are five packet types:
 
 ## Packet formats
 
-The PDF document [MorseKOB packet diagrams](https://github.com/MorseKOB/PyKOB/wiki/docs/MorseKOB%20packet%20diagrams.pdf) describes the structure of the various packet types. Note the following:
+The structure of the various packet types:  
+
+[[https://github.com/MorseKOB/PyKOB/wiki/docs/img/MorseKOB-packet-diagrams.jpg|alt=Packet Formats]]  
+
+([Packet Diagram PDF](https://github.com/MorseKOB/PyKOB/wiki/docs/MorseKOB%20packet%20diagrams.pdf))
+
+Note the following:
 * The format of the _acknowledge_ packet is not shown. It is a simple 2-byte packet containing only the command code.
 * The _flags_ field in the ID packet is not used in PyKOB.
 * The _data packet format_ should be seen as the _code packet format_.
