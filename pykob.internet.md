@@ -23,12 +23,27 @@ Internet.**read**()
 Internet.**write**(_code_)
 * _code_: the code sequence to be sent
 
+Internet.**set_officeID**(officeID)
+* _officeID_: the office/station ID to be used on the connected wire
+
+Internet.**monitor_IDs**(ID_callback)
+* _ID_callback_: the function to call when incoming and outgoing station IDs are detected
+
+Internet.**monitor_sender**(sender_callback)
+* _sender_callback_: the function to call when a sender is detected
+
 ### Internet attribute
 
 Internet.**tLastListener**
 * the most recent time some other station on the same wire sent an ID or code packet (this read-only attribute can be used to determine whether an active listener is on the wire)
 
-### Callback function
+### Callback functions
 
 _callback_(_code_)
 * _code_: a code sequence received from the internet
+
+_ID_callback_(_id_)
+* _id_: the office ID that was sent or received
+
+_sender_callback_(_id_)
+* _id_: the sender's office ID
