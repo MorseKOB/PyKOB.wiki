@@ -21,3 +21,11 @@ The solid lines of the block diagram represent the flow of [code sequences](http
 If the last element of a code sequence has the special value +1, then the circuit (for that component, at least) is to be left closed. Three variables are used to keep track of the state of their respective components: `kob_latched`, `keyboard_latched`, and `internet_latched`. If one of these variables is `True`, then that means its component is latched in a closed condition.
 
 Two other state variables enter into the picture. One is `connected`, which is toggled whenever the user clicks on the Connect button. The other is `circuit_closer`, which reflects whether the virtual switch across the external key is closed or not.
+
+Now let's review the basic principles of operation:
+* Anything heard on the sounder needs to be processed by the code reader...and nothing else.
+* The key can send only if the keyboard is latched, and vice versa.
+* The key and keyboard can send to the sounder only if the internet is latched. However, they must send to the internet even if the internet is unlatched. This is so a remote station can know the state of the local system, even if the remote station's key is open.
+* When the user disconnects from the internet or changes wire numbers, the internet needs to be latched if it isn't already. If this is a new latching, then the sounder and code reader need to be notified.
+
+While this may seem simple enough, it gets more complicated because parallel threads are running. For example, the callback functions in `pykob.internet` and `pykob.morse` may still issue a few characters even after the user has disconnected from the internet. This requires extra attention to guard against unwanted side-effects.
