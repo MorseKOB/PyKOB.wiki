@@ -12,7 +12,7 @@ The boxes in the block diagram represent the major functions of the program. For
 * The **code reader**: In a way, this function corresponds to the operator's mill (typewriter). It provides a record of transmissions sent and received, either locally or over the wire. The `Reader` class in the `pykob.morse` module provides this function.
 * The **keyboard sender**: This is an aid for use by an operator who either isn't proficient at Morse or doesn't have a key available. It can also be used to send canned text from a computer file. In its operation it's analogous to the keyboard of a Teletype system. The `Sender` class in the `pykob.morse` module handles the conversion of text to Morse.
 * The **station list**: This box doesn't have a counterpart in the real world, but it's an important feature of the MKOB program nonetheless. It provides visibility of which other operators are connected to the same wire, and it facilitates turn taking when multiple operators are participating in a net. This function is provided by the `kobstationlist` module.
-* The **"local loop"**: Finally, we come to the `kobmain` module, which handles the gory details of integrating the other functions. _I think of it as corresponding to a telegraph office's local loop, which essentially does the same thing._
+* The **"local loop"**: Finally, we come to the `kobmain` module, which handles the gory details of integrating the other functions. This module can be thought of as corresponding to a telegraph office's local loop, which essentially does the same thing. The 'local loop' is basically the program's gatekeeper, overseeing the interaction of all the other components.
 
 ## Information flow
 
