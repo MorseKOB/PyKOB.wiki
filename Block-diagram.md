@@ -16,5 +16,8 @@ The boxes in the block diagram represent the major functions of the program. For
 
 ## Information flow
 
-The solid lines of the block diagram represent the flow of [code sequences](https://github.com/MorseKOB/PyKOB/wiki/Code-sequences#code-sequences) as they move through the program. The solid lines depict information flow other than Morse, specifically information about the status of station IDs for updating the station list display.
+The solid lines of the block diagram represent the flow of [code sequences](https://github.com/MorseKOB/PyKOB/wiki/Code-sequences#code-sequences) as they move through the program. The dashed lines depict information flow other than Morse, specifically information about the status of station IDs for updating the station list display.
 
+If the last element of a code sequence has the special value +1, then the circuit (for that component, at least) is to be left closed. Three variables are used to keep track of the state of their respective components: `kob_latched`, `keyboard_latched`, and `internet_latched`. If one of these variables is `True`, then that means its component is latched in a closed condition.
+
+Two other state variables enter into the picture. One is `connected`, which is toggled whenever the user clicks on the Connect button. The other is `circuit_closer`, which reflects whether the virtual switch across the external key is closed or not.
