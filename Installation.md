@@ -7,7 +7,9 @@ We currently have an installer that works for Windows 10. Installers for macOS a
 1. Unzip the file.
 1. Find the MKOB4\MKOB4.exe executable and create a shortcut to it on your desktop.
 ## How to run the program
-Double-click on the desktop shortcut. The familiar MorseKOB window should appear on your screen. A Windows Command Prompt window will also appear. This is temporary for troubleshooting during beta testing.
+Double-click on the desktop shortcut. If you get a warning message from Windows saying it doesn't recognize the app, you can safely bypass the warning by clicking on `More info` and `Run anyway`.
+
+The familiar MorseKOB window should appear on your screen. A Windows Command Prompt window will also appear. This is temporary for troubleshooting during beta testing.
 * Type a tilde (~) in the keyboard sender window to open the circuit. You should hear a click from your speakers.
 * Type a few characters in the sender window. You should hear the Morse and the characters will be displayed in the reader window.
 * Close the circuit by typing a plus sign (+).
