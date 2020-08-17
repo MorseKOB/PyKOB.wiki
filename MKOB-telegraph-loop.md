@@ -1,6 +1,6 @@
-# MKOB loop
+# MKOB telegraph loop
 
-The following diagram depicts the telegraph loop implemented by the MKOB program, from the users point of view. For more detail on how data flows within the program, see [MKOB architecture](https://github.com/MorseKOB/PyKOB/wiki/Block-diagram#mkob-architecture).
+The following diagram depicts the telegraph loop implemented by the MKOB program, from the users point of view. For more detail on how data flows within the program, see [MKOB internal structure](https://github.com/MorseKOB/PyKOB/wiki/MKOB-internal-structure#mkob-internal-structure).
 
 [[https://github.com/MorseKOB/PyKOB/wiki/docs/img/MKOB-loop.png|alt=MKOB loop]]
 
@@ -28,4 +28,4 @@ As mentioned above, the code reader is a passive component and always represents
 
 ## Internet
 
-The `internet_latched` variable is `True` if and only if the keys of the remote stations connected to the same wire are closed. If any remote key is open, the `internet_latched` will be `False`. In the case where MKOB is not connected to any wire, then `internet_latched` is `True`.
+The `internet_latched` variable is `True` if and only if the keys of the remote stations connected to the same wire are all closed. If any remote key is open, `internet_latched` will be `False`. In the case where MKOB is not connected to any wire, then `internet_latched` is `True`.
