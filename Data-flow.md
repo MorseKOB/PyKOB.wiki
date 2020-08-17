@@ -1,4 +1,4 @@
-# MKOB architecture
+# MKOB data flow
 
 Here's a block diagram showing the functional structure of the MKOB program.
 
