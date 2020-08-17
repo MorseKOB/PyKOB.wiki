@@ -10,7 +10,7 @@ The MKOB telegraph loop consists of four components connected in series.
 * the code reader
 * the internet
 
-The code reader is a passive element, simply responding to the presence or absence of current flowing through the loop and displaying the result as decode text on the screen. The other three elements have the ability to interrupt the flow of current. If any of the three causes the circuit to open, then no current will flow.
+The code reader is a passive element, simply responding to the presence or absence of current flowing through the loop and displaying the result as decoded text on the screen. The other three elements have the ability to interrupt the flow of current. If any of the three causes the circuit to open, then no current will flow.
 
 Three variables in the program reflect the state of the three active components. These are `kob_latched`, `keyboard_latched`, and `internet_latched`. If the latched variable is `True`, that means the corresponding component is in a closed circuit state.
 
