@@ -1,4 +1,4 @@
-# MKOB data flow
+# MKOB internal structure
 
 Here's a block diagram showing the functional structure of the MKOB program.
 
@@ -14,7 +14,7 @@ The boxes in the block diagram represent the major functions of the program. For
 * The **station list**: This box doesn't have a counterpart in the real world, but it's an important feature of the MKOB program nonetheless. It provides visibility of which other operators are connected to the same wire, and it facilitates turn taking when multiple operators are participating in a net. This function is provided by the `kobstationlist` module.
 * The **"local loop"**: Finally, we come to the `kobmain` module, which handles the gory details of integrating the other functions. This module can be thought of as corresponding to a telegraph office's local loop, which essentially does the same thing. The 'local loop' is basically the program's gatekeeper, overseeing the interaction of all the other components.
 
-## Information flow
+## Data flow
 
 The solid lines of the block diagram represent the flow of [code sequences](https://github.com/MorseKOB/PyKOB/wiki/Code-sequences#code-sequences) as they move through the program. The dashed lines depict information flow other than Morse, specifically information about the status of station IDs for updating the station list display.
 
