@@ -11,7 +11,7 @@ Consider the case where a T is sent, followed by an H. At 24 wpm, the code seque
 (-150, 50, -50, 50, -50, 50, -50, 50)
 ```
 
-If the T is played back as soon as it is received, by the time the code sequence for the H is received, 400 ms will have passed (the total duration of the H code sequence. But the delay before the H is supposed to be only 150 ms. So the gap between the T and the H, as played back will be 400 ms instead of 150 ms, a quarter of a second too long.
+If the T is played back as soon as it is received, by the time the code sequence for the H is received, 250 ms will have passed (the total duration of the H code sequence minus the 150 ms of the dash in the T). But the delay before the H is supposed to be only 150 ms. So the gap between the T and the H, as played back will be 250 ms instead of 150 ms, a tenth of a second too long.
 
 To get around this problem, the receiver should buffer the incoming Morse before playing it. The amount of buffering should allow for the worst case, which is an E (one dot length) followed by a J (11 dot lengths)—the difference being 10 dot lengths. At 20 wpm, say, the receiver should wait 600 ms (10 dot lengths) before playing the first character received. That ensures that there will never be any jitter if a short character is followed by a long character.
 
