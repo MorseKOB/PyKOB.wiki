@@ -31,7 +31,7 @@ If you need to install a newer version of Python, you can do so by going to the 
 MKOB 4.0 requires not only Python, but also a couple of third-party Python library package to support sound for the simulated sounder and the serial port for an external key and/or sounder.
 
 * Double-click on the `MKOB4 Scripts` icon on your desktop to open the scripts folder.
-* Double-click on the `InstallPackages.cmd` file.
+* Double-click on the `InstallPackages.cmd` file. Don't worry if you get messages saying you have an older version of PIP.
 * Double-click on the `SysCheck.cmd` file to confirm correct installation. You should see something like this:
 ```
 Python 3.7.2 (tags/v3.7.2:9a3ffc0492, Dec 23 2018, 23:09:28) [MSC v.1916 64 bit (AMD64)]
@@ -45,10 +45,12 @@ Press any key to continue . . .
 
 ### 4. Set your configuration preferences
 
-The MKOB program doesn't have a dialog screen for setting preferences yet. A separate Python program, `Configure.py`, exists for this purpose, but it can only be run from a command prompt window. To set the most common options, you can do the following:
+The MKOB program doesn't have a dialog screen for setting preferences yet. A separate Python program `Configure.py` exists for this purpose, but it can only be run from a command prompt window. To set the most common options, you can do the following:
 
 * Double-click on the `MKOB4 Scripts` icon on your desktop to open the scripts folder.
 * Double-click on the `Settings.cmd` file and follow the on-screen instructions.
+
+The default options are shown in upper case, but can be entered in lower case.
 
 ## Running the program
 
