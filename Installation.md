@@ -28,16 +28,34 @@ If you need to install a newer version of Python, you can do so by going to the 
 
 ### 3. Install prerequisite software packages
 
+MKOB 4.0 requires not only Python, but also a couple of third-party Python library package to support sound for the simulated sounder and the serial port for an external key and/or sounder.
 
+* Double-click on the `MKOB4 Scripts` icon on your desktop to open the scripts folder.
+* Double-click on the `InstallPackages.cmd` file.
+* Double-click on the `SysCheck.cmd` file to confirm correct installation. You should see something like this:
+```
+Python 3.7.2 (tags/v3.7.2:9a3ffc0492, Dec 23 2018, 23:09:28) [MSC v.1916 64 bit (AMD64)]
+PyKOB 1.2.11
+PyAudio PortAudio V19.6.0-devel, revision 396fe4b6699ae929d3a685b3ef8a7e97396139a4
+pySerial 3.4
+USB Serial Port (COM3)
+Press any key to continue . . .
+```
+* If you have an interface connected, its port number should be listed (COM3, in this example). Make a note of it for future reference.
 
-## How to run the program
-Double-click on the desktop shortcut. If you get a warning message from Windows saying it doesn't recognize the app, you can safely bypass the warning by clicking on `More info` and `Run anyway`.
+### 4. Set your configuration preferences
+
+The MKOB program doesn't have a dialog screen for setting preferences yet. A separate Python program, `Configure.py`, exists for this purpose, but it can only be run from a command prompt window. To set the most common options, you can do the following:
+
+* Double-click on the `MKOB4 Scripts` icon on your desktop to open the scripts folder.
+* Double-click on the `Settings.cmd` file and follow the on-screen instructions.
+
+## Running the program
+
+Double-click on the MKOB4 desktop shortcut. If you get a warning message from Windows saying it doesn't recognize the app, you can safely bypass the warning by clicking on `More info` and `Run anyway`.
 
 The familiar MorseKOB window should appear on your screen. A Windows Command Prompt will also appear. This is temporary for troubleshooting during beta testing.
 * Type a tilde (~) in the keyboard sender window to open the circuit. You should hear a click from your speakers.
 * Type a few characters in the sender window. You should hear the Morse and the characters will be displayed in the reader window.
-* Close the circuit by typing a plus sign (+).
-Close the program by clicking the X in the MorseKOB title bar.
-## How to enable your sounder
-
-
+* Close the circuit by typing a plus sign (+). _Note: The Escape key can also be used to toggle the circuit open and closed._
+* Close the program by clicking the X in the MorseKOB title bar.
