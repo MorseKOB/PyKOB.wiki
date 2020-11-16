@@ -1,11 +1,34 @@
-# MKOB 4 beta installation instructions
-## This is a very rough draft!
-We currently have an installer that works for Windows 10. Installers for macOS and Linux will follow soon. We will have some kind of mechanism for installing MKOB 4 on earlier versions of Windows, although it may not be as easy to use as the Win10 installer.
-## Installation instructions
-1. Open the folder at https://1drv.ms/u/s!AqnBbsz_ABrPhKxw44X7dlCnl7N5PA?e=u9pfwR.
-1. Download the MKOB-W32.zip or MKOB-W64.zip, as appropriate.
-1. Unzip the file.
-1. Find the MKOB4.exe executable and create a shortcut to it on your desktop. (Right-click on the MKOB4.exe file and select `Send to > Desktop`.)
+# MKOB 4.0 installation
+
+## Windows
+
+For the time being, installing MKOB 4.0 on Windows is a multi-step process:
+
+1. Download the MKOB software.
+1. Install Python.
+1. Install prerequisite Python packages.
+1. Tailor the program's settings to your computer's configuration.
+
+### 1. Download the MKOB software.
+
+* Download the file at [mtc-ac.dyndns.org/downloads/InstallMKOB.cmd](http://mtc-ac.dyndns.org/downloads/InstallMKOB.cmd) and save it in some convenient folder, such as `Downloads`.
+* Go to the folder where you saved the `InstallMKOB.cmd` file and run it by double-clicking on its icon. Windows my warn you that downloaded command scripts may be dangerous. You can bypass this warning by clicking on `More info` and then `Run anyway`.
+* The command script creates two shortcuts on your desktop: `MKOB4` and `MKOB4 Scripts`.
+* If you wish, you can delete the `InstallMKOB.cmd` file.
+
+### 2. Install Python
+
+MKOB 4.0 requires Python 3.5 or later. To determine which version of Python (if any) is installed on your computer, do the following:
+
+* Double-click on the `MKOB4 Scripts` icon on your desktop to open the scripts folder.
+* Double-click on the `SysCheck.cmd` file.
+* If Python is installed, its version number will be displayed.
+
+If you need to install a newer version of Python, you can do so by going to the Python site at [python.org/downloads](https://www.python.org/downloads/). _Note: Python 3.9 is not compatible with Windows 7. If you're running Win 7, you should install Python 3.8 instead._
+
+### 3. Install prerequisite software packages
+
+
 
 ## How to run the program
 Double-click on the desktop shortcut. If you get a warning message from Windows saying it doesn't recognize the app, you can safely bypass the warning by clicking on `More info` and `Run anyway`.
