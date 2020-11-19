@@ -28,7 +28,7 @@ If you need to install a newer version of Python, you can do so by going to the 
 
 ### 3. Install prerequisite software packages
 
-MKOB 4.0 requires not only Python, but also a couple of third-party Python library package to support sound for the simulated sounder and the serial port for an external key and/or sounder.
+MKOB 4.0 requires not only Python, but also a couple of third-party Python library packages to support sound for the simulated sounder and the serial port for an external key and/or sounder.
 
 * Double-click on the `MKOB4 Scripts` icon on your desktop to open the scripts folder.
 * Double-click on the `InstallPackages.cmd` file. This may take several minutes, so be patient. And don't worry if you get messages saying you have an older version of PIP.
