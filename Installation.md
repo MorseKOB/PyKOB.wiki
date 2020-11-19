@@ -54,12 +54,17 @@ The default options are shown in upper case, but can be entered in lower case.
 
 ## Running the program
 
-Double-click on the MKOB4 desktop shortcut. If you get a warning message from Windows saying it doesn't recognize the app, you can safely bypass the warning by clicking on `More info` and `Run anyway`.
+Double-click on the MKOB4 desktop shortcut. The familiar MorseKOB window should appear on your screen. If you get a warning message from Windows saying it doesn't recognize the app, you can safely bypass the warning by clicking on `More info` and `Run anyway`.
 
-The familiar MorseKOB window should appear on your screen. A Windows Command Prompt will also appear. This is temporary for troubleshooting during beta testing.
-* Type a tilde (~) in the keyboard sender window to open the circuit. You should hear a click from your speakers.
+Try the following:
+* Type a tilde (~) in the keyboard sender window to open the circuit. You should hear a click from your speakers or from your sounder, depending on how your setup is configured.
 * Type a few characters in the sender window. You should hear the Morse and the characters will be displayed in the reader window.
 * Close the circuit by typing a plus sign (+). _Note: The Escape key can also be used to toggle the circuit open and closed._
-* Close the program by clicking the X in the MorseKOB title bar.
+
+Close the program by clicking the X in the MorseKOB title bar (or by going to the `File > Exit` menu).
 
 If you connect to a wire, remember to first enter your station ID (e.g., office call, first name, location).
+
+## Updating the program
+
+To update MKOB to the latest version, open the `MKOB4 Scripts` folder and double-click on the `InstallMKOB.cmd` file.
