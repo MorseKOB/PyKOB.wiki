@@ -11,7 +11,7 @@ For the time being, installing MKOB 4.0 on Windows is a multi-step process:
 
 ### 1. Download the MKOB software.
 
-* Download the file at [mtc-ac.dyndns.org/downloads/InstallMKOB.cmd](http://mtc-ac.dyndns.org/downloads/InstallMKOB.cmd) or [InstallMKOB](scripts/download-InstallMKOB-cmd.html) and save it in some convenient folder, such as `Downloads`.
+* Download the file at [mtc-ac.dyndns.org/downloads/InstallMKOB.cmd](http://mtc-ac.dyndns.org/downloads/InstallMKOB.cmd) or [MKOB Installer](http://htmlpreview.github.io/?https://raw.githubusercontent.com/wiki/MorseKOB/PyKOB/scripts/download-InstallMKOB-cmd.html) and save it in some convenient folder, such as `Downloads`.
 * Go to the folder where you saved `InstallMKOB.cmd` and run it by double-clicking on its icon. Windows may warn you that downloaded command scripts can be dangerous. You can bypass this warning by clicking on `More info` and then `Run anyway`.
 * The command script creates two shortcuts on your desktop: `MKOB4` and `MKOB4 Scripts`.
 * If you wish, you can delete the `InstallMKOB.cmd` file.
