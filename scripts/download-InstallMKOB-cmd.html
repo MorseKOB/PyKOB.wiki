@@ -14,18 +14,16 @@ function saveData(blob, fileName)
     a.click();
     window.URL.revokeObjectURL(url);
 }
+var xhr = new XMLHttpRequest();
+xhr.open("GET", 'https://raw.githubusercontent.com/MorseKOB/PyKOB/master/scripts/InstallMKOB.cmd');
+xhr.responseType = "blob";
+
+xhr.onload = function () {
+    saveData(this.response, 'InstallMKOB.cmd');
+};
+xhr.send();
 </script>
 </head>
 <body>
-    <script>
-        var xhr = new XMLHttpRequest();
-        xhr.open("GET", 'https://raw.githubusercontent.com/MorseKOB/PyKOB/master/scripts/InstallMKOB.cmd');
-        xhr.responseType = "blob";
-
-        xhr.onload = function () {
-            saveData(this.response, 'InstallMKOB.cmd');
-        };
-        xhr.send();
-    </script>
 </body>
 </html>
